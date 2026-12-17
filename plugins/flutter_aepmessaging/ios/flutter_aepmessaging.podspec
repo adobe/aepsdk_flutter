@@ -13,7 +13,7 @@ Pod::Spec.new do |s|
   s.source_files = 'Classes/**/*'
   s.public_header_files = 'Classes/**/*.h'
   s.dependency 'Flutter'
-  s.dependency 'AEPMessaging', '~> 5.0'
+  s.dependency 'AEPMessaging', '>= 5.19.0', '< 6.0.0'
   s.dependency 'AEPCore', '~> 5.0'
   s.platform = :ios, '12.0'
 
