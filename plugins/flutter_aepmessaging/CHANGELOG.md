@@ -1,3 +1,6 @@
+## Unreleased
+* Require `AEPMessaging` iOS 5.19.0 or later, which re-syncs tracked Live Activity update tokens when collect consent changes from no to yes.
+
 ## 5.1.0
 * Fixed Android `refreshInAppMessages` returning `Unit` instead of `null` over the method channel, causing a type mismatch on the Flutter side.
 
